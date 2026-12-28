@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.74" android:scaleY="0.74">
+        <!-- Shadow, tires and silver wheel faces. -->
+        <path android:fillColor="#1E252E" android:pathData="M8,77L91,62Q103,65 103,72L67,79Q50,85 27,83Q14,82 8,77Z" />
+        <path android:fillColor="#080A0D" android:pathData="M16,68L34,68L33,76Q30,81 23,81Q15,80 15,74ZM57,65L71,58Q79,61 76,72Q73,82 65,83Q55,84 54,76ZM87,55L96,51Q101,54 99,64Q97,72 92,73Q85,74 85,67Z" />
+        <path android:fillColor="#B2B7BC" android:pathData="M61,69C63,62 68,60 71,63C75,66 72,75 69,79C65,83 60,80 60,76C59,74 60,71 61,69ZM89,61C90,56 94,54 96,56C99,58 97,65 95,68C92,72 88,69 88,66Z" />
+        <path android:fillColor="#52606A" android:pathData="M63,70L65,67L67,67L67,70ZM68,72L71,69L70,74L68,75ZM62,75L65,74L66,78L63,78ZM91,60L93,58L94,59L93,61ZM94,63L96,62L95,66L93,66ZM89,66L91,64L92,68L90,68Z" />
+        <!-- Silhouette and the black Esprit body. -->
+        <path android:fillColor="#14171C" android:strokeColor="#69747E" android:strokeWidth="0.8"
+            android:pathData="M7,65Q7,59 9,54L13,49Q22,44 35,43L45,31Q52,28 72,28Q78,28 82,31L91,42L97,44Q101,46 101,50L102,57L99,62L97,62Q99,54 95,53Q89,52 87,62L86,66L74,71Q77,61 72,59Q65,55 60,64Q57,69 57,75L53,77L14,75Q8,74 7,70Z" />
+        <path android:fillColor="#2D3238" android:pathData="M8,63Q19,68 52,65L60,62Q57,68 57,75L52,76L14,74Q8,74 8,69ZM74,68L86,64L87,59L76,63ZM98,56L102,54L101,58L99,61L97,61Z" />
+        <path android:fillColor="#3A4148" android:pathData="M13,49Q22,45 35,43L60,43L72,44L60,49L52,54L16,55Z" />
+        <path android:fillColor="#505860" android:pathData="M15,49L35,44L57,44L50,47L28,48ZM46,32L50,30Q56,29 72,29Q77,29 81,32L75,31L53,31Z" />
+        <!-- Windshield, pillars and side glass. -->
+        <path android:fillColor="#161E26" android:strokeColor="#697480" android:strokeWidth="0.7"
+            android:pathData="M37,42L47,32Q52,30 73,30L67,43ZM72,43L76,31L81,33L89,43L84,45ZM86,45L90,43L94,45L87,47Z" />
+        <path android:fillColor="#3F4D5A" android:pathData="M42,39L48,33Q55,32 67,32L58,35L51,39ZM76,32L79,33L86,42L81,42Z" />
+        <path android:strokeColor="#11161C" android:strokeWidth="1.6" android:pathData="M81,34L84,45" />
+        <path android:fillColor="#2B3139" android:pathData="M71,47L90,45L97,46L99,49L93,50L74,54L67,58L61,59Z" />
+        <path android:fillColor="#444B53" android:pathData="M70,44L75,44Q77,44 77,46L76,48L69,48Z" />
+        <path android:strokeColor="#838C94" android:strokeWidth="0.65" android:pathData="M70,55L86,52L97,49M75,62L86,59M79,49L82,49M90,47L92,47" />
+        <path android:strokeColor="#111419" android:strokeWidth="0.75" android:pathData="M83,45L85,59L84,64M92,45L94,50" />
+        <!-- Rectangular headlamps, chrome grille and standing star. -->
+        <path android:fillColor="#DBE1E4" android:strokeColor="#090C11" android:strokeWidth="0.85"
+            android:pathData="M11,53L19,52L18,59L9,59ZM44,51Q54,50 60,53Q61,55 59,59L42,60Z" />
+        <path android:strokeColor="#838F99" android:strokeWidth="0.7" android:pathData="M13,54L12,58M16,54L15,58M48,53L46,58M54,53L53,58M58,54L57,57" />
+        <path android:fillColor="#10161D" android:strokeColor="#E0E4E8" android:strokeWidth="1.25"
+            android:pathData="M20,51Q31,50 43,51L40,61Q29,62 18,60Z" />
+        <path android:strokeColor="#89939C" android:strokeWidth="0.52" android:pathData="M20,53L42,53M20,55L41,55M19,57L41,57M19,59L40,59M31,51L29,61" />
+        <path android:strokeColor="#DDE3E8" android:strokeWidth="0.65" android:pathData="M31,48L31,47M29,45a2,2 0,1 1,4,0a2,2 0,1 1,-4,0M31,43L31,45L29.5,46M31,45L32.5,46" />
+        <path android:fillColor="#080B10" android:pathData="M14,68L48,70L47,72L16,71ZM96,46L100,48L100,50L97,49Z" />
+        <path android:fillColor="#C2C8CE" android:pathData="M24,63L35,63L34.6,66L23.7,65.7Z" />
+        <path android:fillColor="#36588B" android:pathData="M24,63L24.7,63L24.4,65.7L23.7,65.7Z" />
+    </group>
+</vector>

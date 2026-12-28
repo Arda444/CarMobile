@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="c200_autumn">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_bosphorus">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_cappadocia">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_coast">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_dunes">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_fjord">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_forest">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_lake">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_lavender">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_lighthouse">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_meadow">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_mediterranean">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_olive_grove">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_plateau">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_reservoir">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_salt_lake">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_sandstone">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_snow">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_waterfall">@drawable/twilight_lake</item>
+    <item type="drawable" name="c200_wheat">@drawable/twilight_lake</item>
+</resources>
